@@ -1,0 +1,36 @@
+# ---------------------------------------------------------------
+# .gitignore — lo que Git NO debe guardar ni subir a GitHub
+# ---------------------------------------------------------------
+
+# --- Datos crudos (públicos en GEO, se descargan desde allí) ---
+00_download_data.R
+GSE121212_readcount.txt
+GSE121212_readcount.txt.gz
+GSE121212_readcount.csv
+*.gz
+
+# --- Resultados (se regeneran al correr el análisis) ---
+GSE121212_outputs/
+VolcanosPlots_final.pdf
+
+# --- Archivos temporales de R / RStudio ---
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+*.Rproj.user
+
+# --- renv: la librería de paquetes instalados es local de cada compu ---
+# (renv/.gitignore ya excluye renv/library; esto es un refuerzo)
+renv/library/
+renv/staging/
+renv/local/
+
+# --- Sistema operativo ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Secretos (por si acaso: nunca deben subirse) ---
+.Renviron
+.env
